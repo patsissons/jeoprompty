@@ -40,7 +40,7 @@ cp .env.example .env.local
 
 ```bash
 OPENROUTER_API_KEY=sk-or-...
-OPENROUTER_MODEL=deepseek/deepseek-v4.1-flash # optional, defaults to openai/gpt-5-nano
+OPENROUTER_MODEL=deepseek/deepseek-v4.1-flash-1214 # optional, defaults to openai/gpt-5-nano
 ```
 
 4. Start both services (Next + local room worker on port 1999):
